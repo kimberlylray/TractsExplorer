@@ -1,2 +1,0 @@
-threshold,cohort,mode,n_available_tracts,n_complete_tracts,n_incomplete_tracts,n_clusters_at_cut1_32,cophenetic_correlation
-0.05,full_available,joint,61,55,6,4.0,0.7731728483949235
